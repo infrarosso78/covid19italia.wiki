@@ -1,8 +1,1 @@
-Welcome to the covid19italia wiki!
-Su Mac con Homebrew:
-
-`brew install ruby`
-installa ruby
-
-`xcode-select --install`
-installa _command line developer tools_
+Hi this is just a fork. Please go to [https://github.com/emergenzeHack/covid19italia/wiki](https://github.com/emergenzeHack/covid19italia/wiki)
